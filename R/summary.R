@@ -68,7 +68,7 @@ summary.cranly_network <- function(object, advanced = TRUE, ...) {
         clo <- closeness(cranly_graph, normalized = FALSE)
         pg_rank <- page_rank(cranly_graph)
         degree <- degree(cranly_graph, normalized = FALSE)
-        eigen_cent <- eigen_centrality(cranly_graph, scale = FALSE)
+        eigen_cent <- eigen_centrality(cranly_graph)
     }
 
     if (perspective == "package") {
